@@ -1,4 +1,4 @@
-import 'package:app1920/utils/singletton.dart';
+import 'package:app1920/utils/singleton.dart';
 import 'package:flutter/material.dart';
 import 'package:app1920/constantes.dart' as cons;
 
