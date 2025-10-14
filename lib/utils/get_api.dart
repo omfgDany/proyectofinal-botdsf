@@ -6,7 +6,7 @@ class NetworkHelper{
     required this.endLng,required this.endLat});
 
   final String url ='https://api.openrouteservice.org/v2/directions/';
-  final String apiKey = '5b3ce3597851110001cf62489d22383db9384dd2bcad3a6f47678d6f';
+  final String apiKey = '5b3ce3597851110001cf6248624d62c7fe1045c09fe1e1359ba180b2';
   final String journeyMode = 'driving-car'; // Change it if you want or make it variable
   final double startLng;
   final double startLat;
