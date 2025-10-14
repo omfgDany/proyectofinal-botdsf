@@ -14,6 +14,12 @@ const amAccent= Color(0xFF906800);
 const azSec= Color(0xFF1320B9);
 const amSec= Color(0xFFF1BB46);
 
+const Color azulOscuroFondo = Color(0xFF0D1B2A);
+
+/// Color azul oscuro intermedio para la barra de navegación y AppBars.
+const Color azulOscuroNav = Color(0xFF1B263B);
+
+
 const usuario = '';
 
 const pass = '';

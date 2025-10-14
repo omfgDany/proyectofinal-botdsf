@@ -1,18 +1,9 @@
-// Importa tus paquetes existentes...
+// lib/main.dart
 import 'package:flutter/material.dart';
+// Importa la pantalla que controla la navegación principal
+import 'package:app1920/screens/main/main_screen.dart'; // Asegúrate que la ruta sea correcta
 
-// 1. AÑADE LA IMPORTACIÓN DE TU NUEVA PANTALLA
-import 'principal.dart';
-
-// El resto de tus importaciones y la función main() se quedan igual
-// ...
-
-Future<void> main() async {
-  WidgetsFlutterBinding.ensureInitialized();
-  // Puedes comentar o eliminar las inicializaciones de la base de datos si no las necesitas
-  // await dbHelper.init(); 
-  // final dir = await getApplicationDocumentsDirectory();
-
+void main() {
   runApp(const MyApp());
 }
 
@@ -22,14 +13,15 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Flutter Demo',
-      debugShowCheckedModeBanner: false,
+      title: 'Mi Aplicación',
       theme: ThemeData(
-        colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
-        useMaterial3: true,
+        primarySwatch: Colors.deepPurple, // Color principal para la app
+        visualDensity: VisualDensity.adaptivePlatformDensity,
       ),
-      // 2. CAMBIA ESTA LÍNEA
-      home: const PantallaPrincipal(), // Antes era: home: SQLite()
+      debugShowCheckedModeBanner: false, // Opcional: para quitar la cinta de "Debug"
+      // La pantalla de inicio de tu aplicación ahora es MainScreen,
+      // que contiene la barra de navegación y gestiona las otras pantallas.
+      home: const MainScreen(),
     );
   }
 }
